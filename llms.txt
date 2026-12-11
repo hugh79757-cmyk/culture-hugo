@@ -1,0 +1,16 @@
+# Culture Tours Guide SEO/GEO information
+# Site: https://culture.techpawz.com/
+
+## Site topic
+Explore cultural experiences, heritage sites, and local traditions. Your English-language guide to understanding the world cultures.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /categories/ : Browse by category
+- /tags/ : Browse by tag
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD, meta description, og:image fallback
